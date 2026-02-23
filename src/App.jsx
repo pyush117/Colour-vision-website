@@ -5,7 +5,7 @@ function App() {
   
   return (
     
-      <div>Helooooooooo</div>
+      <div className="bg-[var(--color-secondary)] font-primary">Helooooooooo</div>
       
     
   )
