@@ -1,0 +1,31 @@
+/* colours */
+
+:root {
+  /* Brand colors */
+  --color-primary: #1e3a8a;
+  --color-secondary: #9333ea;
+
+  /* Accent colors */
+  --color-accent-red: #ef4444;
+  --color-accent-blue: #3b82f6;
+
+  /* Neutrals */
+  --color-bg: #ffffff;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+}
+
+/* fonts */
+
+:root {
+  /* Font families */
+  --font-primary: "Inter", system-ui, sans-serif;
+  --font-accent: "Poppins", system-ui, sans-serif;
+
+  /* Font sizes (optional but professional) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+}
